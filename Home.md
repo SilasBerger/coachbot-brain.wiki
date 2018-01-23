@@ -4,3 +4,4 @@ This Wiki is used for documenting the architecture, development process, and usa
 - [[Architecture, Services and Frameworks|Architecture, Frameworks and Services]]
 
 ## Project Organization
+- [Projects](https://github.com/SilasBerger/coachbot-brain/projects)
