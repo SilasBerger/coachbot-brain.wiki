@@ -4,7 +4,7 @@ This page describes the overall architecture of the services used.
 To be added. Chat integration is set up in the Dialogflow dashboard, to tunnel conversations between Dialogflow and some supported chat clients, such as Facebook Messenger, Telegram, and Google Home. Each of these clients requires addional setup for Dialogflow.
 
 ## Connecting Dialogflow to webhook
-To set up a web hook, open the "Fulfillment" tab in the Dialogflow dashboard, enable Webhook, and enter the exact URL of the inteded webhook endpoint. Note that all webhook requests will be POSTed to a single endpoint, containing all the relevant information, such as parsed intent/action, context objects, etc. Also note that the URL must be publicly available.
+To set up a web hook, open the "Fulfillment" tab in the Dialogflow dashboard, enable Webhook, enter the exact URL of the intended webhook endpoint, and set "Domains" to "Enable webhook for all domains". Note that all webhook requests will be POSTed to a single endpoint, containing all the relevant information, such as parsed intent/action, context objects, etc. Also note that the URL must be publicly available.
 
 To set up a web hook, use some kind of web development framework, that supports RESTful development. In this case, I am using Express.js on Node. Set up the basic project, then add a POST endpoint that matches the URL you entered in the Dialogflow Fulfillment section (for example, if the URL is https://www.myapp.com/chatbot, create a POST endpoint /chatbot). Lastly, enable "use webkook" for all intents that are supposed to use the webhook. If the webhook-generated answer is to be sent to the user, it might be necessary to delete (or not set any) default answers.
 
