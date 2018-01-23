@@ -1,9 +1,9 @@
 - Technical Detail
-..- [[Dialogflow|Dialogflow]]
-..- [[Architecture and Integration|Architecture and Integration]]
+  - [[Dialogflow|Dialogflow]]
+  - [[Architecture and Integration|Architecture and Integration]]
 
 - Tools and Utility
-..- [[Debugging the webhook on a local machine|Debugging the webhook on a local machine]]
+  - [[Debugging the webhook on a local machine|Debugging the webhook on a local machine]]
 
 - Project Organization
-..- [Projects](https://github.com/SilasBerger/coachbot-brain/projects)
+  - [Projects](https://github.com/SilasBerger/coachbot-brain/projects)
