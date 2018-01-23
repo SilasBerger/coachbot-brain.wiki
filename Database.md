@@ -14,7 +14,7 @@ exports.config = {
 ```
 
 ## Connect to DB, save and find documents with mongoose
-See examples/dbExample.js
+See [examples/dbExample.js](https://github.com/SilasBerger/coachbot-brain/blob/master/examples/dbExample.js)
 
 ## Reference
 [http://mongoosejs.com](http://mongoosejs.com)
