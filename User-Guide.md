@@ -1,7 +1,7 @@
 ## Using the cloud version
 Go to our [integration web page](http://coachbot.silasberger.ch/) and start chatting.
 
-Note: Currently, the system regards every user as the same one. If you experience unexpected behavior, you can reset the context by sending `/reset`. The bot will be ready to start a conversation after that.
+**Note:** Currently, the system regards every user as the same one. If you experience unexpected behavior, you can reset the context by sending `/reset`. The bot will be ready to start a conversation after that.
 
 ## Running the project
 
@@ -10,7 +10,7 @@ Any input will start the conversation. The bot will then ask you how you are fee
 
 At any point during a conversation, you can say that you want to change the subject or stop chatting. The bot will take appropriate action.
 
-Note: After the bot has said goodbye, any new user input will start a new conversation.
+**Note:** After the bot has said goodbye, any new user input will start a new conversation.
 
 ## Limitations
 - For testing purposes, the bot doesn't exclude a lesson (on CBT concepts) after it has been taught once. In a production version, the same lesson would not be taught twice.
