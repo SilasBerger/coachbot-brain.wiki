@@ -3,7 +3,7 @@ Go to our [integration web page](http://coachbot.silasberger.ch/) and start chat
 
 **Note:** Currently, the system considers every user as the same one. If you experience unexpected behavior, you can reset the context by sending `/reset`. The bot will be ready to start a conversation after that.
 
-## Running the project
+## Setting up the project
 If you want to host the project yourself, follow these steps.
 1. Clone this repository
 2. Start the business logic server using `node .` from within the repository root. Make sure that the server is publicly accessible (e.g. using the `ngrok` tool, when hosting on a machine in a local network). The application runs on port 3000, as stated by its console log.
