@@ -6,7 +6,7 @@ Go to our [integration web page](http://coachbot.silasberger.ch/) and start chat
 ## Running the project
 If you want to host the project yourself, follow these steps.
 1. Clone this repository
-2. Start the business logic server using `node .` from within the repository root. Make sure that the server is publicly accessible (e.g. using the ngrok tool, when hosting on machine in a private network). The application runs on port 3000, as stated by its console log.
+2. Start the business logic server using `node .` from within the repository root. Make sure that the server is publicly accessible (e.g. using the `ngrok` tool, when hosting on a machine in a private network). The application runs on port 3000, as stated by its console log.
 3. Create a new agent on Dialogflow. On Dialogflow, import our CoachBot agent from the CoachBot.zip folder located in the /misc folder of this repository. **Note:** this hasn't been tested yet!
 4. In Dialogflow, go to the Fulfillment page and set the webhook URL to your server. The webhook endpoint of the server is /webhook (example: `my.coachbot.ch/webhook`). Further information can be found [here](https://github.com/SilasBerger/coachbot-brain/wiki/Architecture-and-Integration).
 5. You can now use the "Try it now" input field in Dialogflow to talk to the bot. 
