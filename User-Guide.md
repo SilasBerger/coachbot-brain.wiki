@@ -10,7 +10,7 @@ If you want to host the project yourself, follow these steps.
 3. Create a new agent on Dialogflow. On Dialogflow, import our CoachBot agent from the CoachBot.zip folder located in the /misc folder of this repository. **Note:** this hasn't been tested yet!
 4. In Dialogflow, go to the Fulfillment page and set the webhook URL to your server. The webhook endpoint of the server is /webhook (example: `my.coachbot.ch/webhook`). Further information can be found [here](https://github.com/SilasBerger/coachbot-brain/wiki/Architecture-and-Integration).
 5. You can now use the "Try it now" input field in Dialogflow to talk to the bot. 
-6. Alternatively, you can take the contents of the /misc/coachbot folder if this repository and upload them to a web host, as an integration page. **Note:** You will need to replace the `iframe` element in `index.html` with the one for your Dialogflow agent, which can be obtained on Dialogflow, under Integrations -> Web Demo.
+6. Alternatively, you can take the contents of the `/misc/coachbot` folder if this repository and upload them to a web host, as an integration page. **Note:** You will need to replace the `iframe` element in `index.html` with the one for your Dialogflow agent, which can be obtained on Dialogflow, under Integrations -> Web Demo.
 
 ## Expected dialog flow
 Any input will start the conversation. The bot will then ask you how you are feeling. Currently supported feelings are happy, sad/depressed, angry, and anxious (although the subsequent dialog is not yet implemented for anxious). All other inputs will trigger the bot to suggest you a lesson that he wants to teach you. You can accept or decline it.
