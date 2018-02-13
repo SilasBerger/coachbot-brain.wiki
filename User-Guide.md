@@ -1,7 +1,7 @@
 ## Using the cloud version
 Go to our [integration web page](http://coachbot.silasberger.ch/) and start chatting.
 
-**Note:** Currently, the system regards every user as the same one. If you experience unexpected behavior, you can reset the context by sending `/reset`. The bot will be ready to start a conversation after that.
+**Note:** Currently, the system considers every user as the same one. If you experience unexpected behavior, you can reset the context by sending `/reset`. The bot will be ready to start a conversation after that.
 
 ## Running the project
 If you want to host the project yourself, follow these steps.
@@ -21,7 +21,7 @@ At any point during a conversation, you can say that you want to change the subj
 
 ## Limitations
 - For testing purposes, the bot doesn't exclude a lesson (on CBT concepts) after it has been taught once. In a production version, the same lesson would not be taught twice.
-- Although CoachBot brain fully works on a per-user basis, the system currently regards every user as the same one. If multiple users were to use CoachBot at the same time, this would lead to unexpected behavior. This is due to the fact that we do not yet identify a user on the integration web page, nor do we store user data yet.
+- Although CoachBot brain fully works on a per-user basis, the system currently considers every user as the same one. If multiple users were to use CoachBot at the same time, this would lead to unexpected behavior. This is due to the fact that we do not yet identify a user on the integration web page, nor do we store user data yet.
 - Due to our architecture, 1 request = 1 reply. If the bot has written something, you have to write next. The bot cannot initiate a conversation.
 
 ## Troubleshooting
